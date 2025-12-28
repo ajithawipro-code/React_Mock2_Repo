@@ -21,6 +21,8 @@ const FleetItem=({item})=>{
 
     const handleDelete=()=>{
 
+        alert("Are you sure to delete");
+        
         deleteFleet(item.id);
     }
 
