@@ -15,12 +15,19 @@ const FleetProvider=({children})=>{
 
     }
 
-    const updateFleet=()=>{
+    const updateFleet=(id, newname, newRegNo)=>{
+
+        setFleet(fleet.map(
+            flee=>flee.id===id ? {...flee, name:newname, regNo:newRegNo} : flee));
+
+
 
 
     }
 
-    const deleteFleet=()=>{
+    const deleteFleet=(id)=>{
+
+        setFleet(fleet.filter(flee=>flee.id!==id));
 
 
     }

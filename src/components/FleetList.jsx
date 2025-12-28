@@ -1,10 +1,25 @@
+import { FleetContext } from "../context/FleetContext";
+import { useContext } from "react";
+import FleetItem from "./FleetItem";
+
 
 
 const FleetList=()=>{
 
-    return(
+    const {fleet}=useContext(FleetContext);
 
-        
+    return(
+        <div>
+            {
+                fleet.map((flee)=>(
+
+                    <FleetItem key={flee.id} item={flee} />
+                ))
+            }
+
+        </div>
+
+
     )
 
 

@@ -17,7 +17,7 @@ const AuthProvider=({children})=>{
 
     const login=(email,password)=>{
 
-        if(email==="admin@gmail.com" && password === "1234")
+        if(email==="admin@gmail.com" && password === "admin1234")
         {
             localStorage.setItem("isAuth","true");
             setisAuth(true);

@@ -4,7 +4,7 @@ import { useContext } from "react";
 import Login from "./pages/Login";
 import { Routes, Route } from "react-router-dom";
 import Navbar from './components/Navbar'
-import Home from './components/Home'
+import Home from './pages/Home'
 import AddFleet from './components/AddFleet';
 import FleetList from './components/FleetList';
 
