@@ -30,7 +30,7 @@ function Login(){
     return (
 
      <div>
-        <h2>Welcome to Admin Page</h2>
+        <h2>Welcome to Login Page</h2>
         <input type="email" placeholder="Enter email" value={email} onChange={(e)=>setEmail(e.target.value)} />
         <input type="password" placeholder="Enter password" value={password} onChange={(e)=>setPassword(e.target.value)} />
 

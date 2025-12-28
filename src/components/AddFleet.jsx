@@ -28,6 +28,7 @@ const AddFleet=()=>{
     return (
 
         <div>
+            <h2>Welcome to Admin DashBoard</h2>
            <h2>Add Fleet Here</h2>
            <input type="text" placeholder="Enter Driver Name" value={name} onChange={(e)=>setName(e.target.value)} />
            <input type="text" placeholder="Enter Reg Number" value={regNo} onChange={(e)=>setRegNo(e.target.value)} />

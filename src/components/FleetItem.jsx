@@ -29,6 +29,7 @@ const FleetItem=({item})=>{
     return (
 
         <div className="fleetcard">
+        
             <p><b>Name:</b> {item.name}</p>
             <p><b>RegNo: </b>{item.regNo}</p>
             <p><b>Availability: </b>{item.available}</p>
