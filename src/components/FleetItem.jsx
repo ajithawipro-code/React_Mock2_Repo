@@ -1,5 +1,6 @@
 import { FleetContext } from "../context/FleetContext";
 import { useContext } from "react";
+import './FleetCard.css'
 
 import React from "react";
 
@@ -25,9 +26,10 @@ const FleetItem=({item})=>{
 
     return (
 
-        <div>
-            <p>Name: {item.name}</p>
-            <p>RegNo: {item.regNo}</p>
+        <div className="fleetcard">
+            <p><b>Name:</b> {item.name}</p>
+            <p><b>RegNo: </b>{item.regNo}</p>
+            <p><b>Availability: </b>{item.available}</p>
 
             <button onClick={handleUpdate}>Update Fleet</button>
             <button onClick={handleDelete}>Delete</button>

@@ -1,6 +1,7 @@
 import { FleetContext } from "../context/FleetContext";
 import { useContext } from "react";
 import FleetItem from "./FleetItem";
+import './FleetCard.css'
 
 
 
@@ -9,7 +10,7 @@ const FleetList=()=>{
     const {fleet}=useContext(FleetContext);
 
     return(
-        <div>
+        <div className="fleetlist">
             {
                 fleet.map((flee)=>(
 

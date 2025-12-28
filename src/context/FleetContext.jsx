@@ -10,7 +10,7 @@ const FleetProvider=({children})=>{
 
     const addFleet=(name,regNo)=>{
 
-        setFleet([...fleet, {id:Date.now(), name, regNo, available: true}]);
+        setFleet([...fleet, {id:Date.now(), name, regNo, available: "true"}]);
 
 
     }
